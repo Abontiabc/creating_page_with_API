@@ -1,0 +1,77 @@
+{
+  "bags": [
+    {
+      "id": 1,
+      "name": "Classic Leather Backpack",
+      "type": "Backpack",
+      "material": "Pure Leather",
+      "price": 49.99,
+      "rating": 4.7,
+      "image": "https://i.ibb.co.com/NdT9hfXy/Classic-Leather-Backpack.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Modern Travel Bag",
+      "type": "Travel Bag",
+      "material": "Polyester",
+      "price": 39.99,
+      "rating": 4.5,
+      "image": "https://i.ibb.co.com/bgHhkH1Z/Modern-Travel-Bag.webp"
+    },
+    {
+      "id": 3,
+      "name": "Casual Canvas Bag",
+      "type": "Canvas Bag",
+      "material": "Canvas Cotton",
+      "price": 24.99,
+      "rating": 4.2,
+      "image": "https://i.ibb.co.com/fzYB78Cd/Casual-Canvas-Bag.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Women's Handbag",
+      "type": "Hand Bag",
+      "material": "Premium PU Leather",
+      "price": 34.99,
+      "rating": 4.6,
+      "image": "https://i.ibb.co.com/zhWQvtPk/Women-s-Handbag.webp"
+    },
+    {
+      "id": 5,
+      "name": "Laptop Backpack",
+      "type": "Backpack",
+      "material": "Nylon Fiber",
+      "price": 44.99,
+      "rating": 4.4,
+      "image": "https://i.ibb.co.com/TJnZQyW/Laptop-Backpack.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Mini Shoulder Bag",
+      "type": "Shoulder Bag",
+      "material": "Soft PU",
+      "price": 19.99,
+      "rating": 4.1,
+      "image": "https://i.ibb.co.com/Pv6RdrrX/Mini-Shoulder-Bag.jpg"
+    },
+    {
+      "id": 7,
+      "name": "School Backpack",
+      "type": "Backpack",
+      "material": "Polyester",
+      "price": 29.99,
+      "rating": 4.3,
+      "image": "https://i.ibb.co.com/pv9fRRSV/School-Backpack.webp"
+    },
+    {
+      "id": 8,
+      "name": "Large Duffel Bag",
+      "type": "Duffel Bag",
+      "material": "Waterproof Nylon",
+      "price": 59.99,
+      "rating": 4.8,
+      "image": "https://i.ibb.co.com/d0L32njx/Large-Duffel-Bag.jpg"
+    }
+  ]
+}
+

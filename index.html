@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bag Store</title>
+
+  <!-- DaisyUI + Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.6.0/dist/full.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-base-200" data-theme="dark">
+
+  <!-- NAVBAR -->
+  <div class="navbar bg-base-100 shadow">
+    <div class="flex-1 flex items-center gap-2">
+      <!-- Logo -->
+      <img src="bag.jpg" alt="Bag" class="w-10 h-10 rounded" />
+      <a class="btn btn-ghost text-xl normal-case">BagStore</a>
+    </div>
+
+    <div class="flex-none gap-2">
+      <input type="text" placeholder="Search bags..." class="input input-bordered w-40" />
+      <button class="btn btn-outline btn-sm">Cart</button>
+      <button class="btn btn-outline btn-sm">Login</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="p-6">
+    <h1 class="text-3xl font-bold mb-6">Latest Bags</h1>
+
+    <!-- Cards Grid -->
+    <div id="bagContainer" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+      <!-- JS loads here -->
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+<footer class="footer p-10 bg-base-300 text-base-content mt-10">
+  <!-- Logo + description + social icons -->
+  <aside>
+    <h2 class="text-xl font-bold">BagStore</h2>
+    <p>Quality bags for every journey.</p>
+
+    <!-- Social Media Icons -->
+    <div class="flex gap-3 mt-4">
+      <a href="#" class="btn btn-circle btn-sm btn-primary hover:bg-blue-600">
+        <img src="facebook.png" alt="Facebook" class="w-12 h-8"/>
+      </a>
+      <a href="#" class="btn btn-circle btn-sm btn-primary hover:bg-sky-400">
+        <img src="twitter.png" alt="Twitter" class="w-12 h-8"/>
+      </a>
+      <a href="#" class="btn btn-circle btn-sm btn-primary hover:bg-pink-500">
+        <img src="instagram.png" alt="Instagram" class="w-12 h-8"/>
+      </a>
+      <a href="#" class="btn btn-circle btn-sm btn-primary hover:bg-red-600">
+        <img src="youtube.png" alt="YouTube" class="w-12 h-8"/>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Categories -->
+  <nav>
+    <h6 class="footer-title">Categories</h6>
+    <a class="link link-hover">Backpack</a>
+    <a class="link link-hover">Hand Bag</a>
+    <a class="link link-hover">Travel Bag</a>
+  </nav>
+
+  <!-- Support -->
+  <nav>
+    <h6 class="footer-title">Support</h6>
+    <a class="link link-hover">Help Center</a>
+    <a class="link link-hover">Warranty</a>
+    <a class="link link-hover">Return Policy</a>
+  </nav>
+
+  <!-- Company -->
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact : 01xxxxxxxxx</a>
+    <a class="link link-hover">Careers</a>
+  </nav>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
